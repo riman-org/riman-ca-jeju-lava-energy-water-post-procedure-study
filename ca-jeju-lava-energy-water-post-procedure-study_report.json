@@ -862,5 +862,9 @@
       ],
       "conclusion": "La formulation RIMAN Skincare « Eau de Lave de Jeju » démontre une compatibilité sensorielle supérieure pour les peaux sèches et sensibles post-procédure dans les conditions hivernales canadiennes, comme en témoigne une note Top-2-Box de 87.5 % pour le confort de la texture. Cependant, le produit souffre d'un déficit sévère de confiance des consommateurs concernant sa composition minérale et son statut réglementaire, entraînant un NPS de -46.5. Le principal obstacle à l'adoption, en particulier dans le secteur B2B, est le manque de données cliniques vérifiables soutenant les revendications de filtration volcanique et de nutrition minérale. Les recommandations stratégiques incluent la priorité donnée à la publication d'études cliniques indépendantes, l'amélioration de la transparence autour des désignations INCI et l'exploitation de supports marketing mettant l'accent sur le rôle du zinc dans la réparation de la barrière, ce qui résonne avec 99.5 % des utilisateurs interrogés. Sans combler ces lacunes informationnelles, le produit risque de rester une aide sensorielle de niche plutôt que d'atteindre une crédibilité dermatologique grand public sur le marché canadien."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
